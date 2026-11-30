@@ -37,9 +37,9 @@ namespace Voting
             this.lblLogin.AutoSize = true;
             this.lblLogin.Location = new System.Drawing.Point(26, 64);
             this.lblLogin.Name = "lblLogin";
-            this.lblLogin.Size = new System.Drawing.Size(57, 19);
+            this.lblLogin.Size = new System.Drawing.Size(51, 19);
             this.lblLogin.TabIndex = 1;
-            this.lblLogin.Text = "Логин *";
+            this.lblLogin.Text = "Логин ";
             // 
             // txtLogin
             // 
@@ -53,9 +53,9 @@ namespace Voting
             this.lblName.AutoSize = true;
             this.lblName.Location = new System.Drawing.Point(26, 124);
             this.lblName.Name = "lblName";
-            this.lblName.Size = new System.Drawing.Size(46, 19);
+            this.lblName.Size = new System.Drawing.Size(40, 19);
             this.lblName.TabIndex = 3;
-            this.lblName.Text = "Имя *";
+            this.lblName.Text = "Имя ";
             // 
             // txtName
             // 
@@ -85,9 +85,9 @@ namespace Voting
             this.lblPass.AutoSize = true;
             this.lblPass.Location = new System.Drawing.Point(26, 244);
             this.lblPass.Name = "lblPass";
-            this.lblPass.Size = new System.Drawing.Size(220, 19);
+            this.lblPass.Size = new System.Drawing.Size(56, 19);
             this.lblPass.TabIndex = 7;
-            this.lblPass.Text = "Пароль * (не короче 3 символов)";
+            this.lblPass.Text = "Пароль";
             // 
             // txtPass
             // 
@@ -102,9 +102,9 @@ namespace Voting
             this.lblPass2.AutoSize = true;
             this.lblPass2.Location = new System.Drawing.Point(26, 304);
             this.lblPass2.Name = "lblPass2";
-            this.lblPass2.Size = new System.Drawing.Size(136, 19);
+            this.lblPass2.Size = new System.Drawing.Size(130, 19);
             this.lblPass2.TabIndex = 9;
-            this.lblPass2.Text = "Повторите пароль *";
+            this.lblPass2.Text = "Повторите пароль ";
             // 
             // txtPass2
             // 

@@ -120,7 +120,7 @@ namespace Voting
             this.MinimizeBox = false;
             this.Name = "LoginForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Голосование — вход";
+            this.Text = "вход";
             this.ResumeLayout(false);
             this.PerformLayout();
 
